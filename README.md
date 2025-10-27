@@ -18,8 +18,9 @@ Designed to showcase developer information, projects, and contact details in a *
 
 ### 🖼️ Preview
 <p align="center">
-  <img src="https://github.com/kerollisemad/DevFolio_Bootstrab/blob/master/preview.png" alt="DevFolio Preview" width="700"/>
+  <img src="https://raw.githubusercontent.com/kerollisemad/DevFolio_Bootstrab/master/preview.png" alt="DevFolio Preview" width="700"/>
 </p>
+>
 
 ---
 
