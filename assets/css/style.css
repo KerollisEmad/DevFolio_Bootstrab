@@ -1,0 +1,526 @@
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+    background-color: #f5f5f5;
+}
+
+/* !-------Global rules */
+
+h1, h2, h3, h4, h5, h6 {
+    color: #1e1e1e;
+    margin-top: 0;
+    margin-bottom: .5rem;
+    font-weight: 500;
+    line-height: 1.2;
+}
+p {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    color: #4e4e4e;
+}
+
+
+
+
+
+
+
+/* !------home  */
+
+.home {
+  height: 100vh;
+  background-image: url(../images/hero-bg.jpg);
+  background-size: cover;
+}
+
+.overlay {
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.6);
+  top: 0;
+  left: 0px;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  opacity: 0.9;
+  z-index: 1;
+}
+
+/* !-------- header */
+header nav ul li a {
+    position: relative;
+}
+header nav ul li a::before {
+    content: "";
+    position: absolute;
+    width: 100%;    
+    height: 2px;
+    bottom: -6px;
+    left: 0;
+    width: 0;
+    background-color: #fff;
+    visibility: hidden;
+    transition: all 0.3s ease-in-out 0s;
+}
+.navbar .active:before {
+    visibility: visible;
+    width: 80%;
+}
+header nav ul li a:hover::before{
+    color: #fff;
+    width: 80%;
+}
+
+/* ! utalities */
+
+.box-shadow-full {
+    padding: 3rem 1.25rem;
+    position: relative;
+    background-color: #fff;
+    margin-bottom: 3rem;
+    z-index: 2;
+    box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.06), 0 2px 5px 0 rgba(0, 0, 0, 0.2);
+}
+@media (min-width: 768px) {
+    .box-shadow-full {
+        padding: 3rem;
+    }
+}
+
+
+/* !--------- about */
+.about {
+  padding: 50px 0;
+}
+.progress,
+.progress-stacked {
+  --bs-progress-height: 14px;
+  --bs-border-radius: 3px;
+}
+.progress-bar {
+  --bs-progress-bar-bg: #0078ff;
+}
+.skill-mf .progress {
+  background-color: #cde1f8;
+}
+.about .skill {
+  font-size: 17px;
+  color: #1e1e1e;
+}
+.about p {
+  color: #4e4e4e;
+}
+.about b {
+  color: #1e1e1e;
+}
+.about h2.header-about {
+  color: #1e1e1e;
+  position: relative;
+  font-size: 32px;
+  width: fit-content;
+}
+.about h2.header-about::after {
+    content: "";
+    position: absolute;
+    background-color: #0078ff;
+    height: 3px;
+    width: 100px;
+    bottom: -12px;
+    left: 2px;
+}
+.about .load {
+    font-size: 1.25rem;
+    font-weight: 300;
+}
+
+
+
+/* !-----------services */
+
+
+.services {
+    padding: 50px 0;
+}
+
+/* ! Start style main header all sections */
+
+.header-services {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+.header-services h2 {
+    font-size: 3rem;
+    font-weight: bold;
+    text-transform: uppercase;
+
+}
+.header-services p {
+    text-decoration: none;
+    color: #4e4e4e;
+}
+.header-services span {
+    display: block;
+    width: 40px;
+    height: 5px;
+    background-color: #0078ff;
+    margin: 0 auto;
+}
+
+/* ! End  style main header all sections */
+
+.box-shadow-card {
+    box-shadow: 0 13px 8px -10px rgba(0, 0, 0, 0.1);
+}
+
+.services .card {
+    background-color: #fff;
+    padding: 2.5rem 1.3rem;
+    border-radius: 1rem;
+    margin-bottom: 3rem;
+    text-align: center;
+    border: none;
+}
+.services .card:hover .icon {
+    background-color: #0078ff;
+    box-shadow: 0 0 0 10px #cde1f8;
+    transition:  background-color .5s , box-shadow .5s;
+}
+.services .card:hover .icon i {
+    color: #fff;
+    transition: color .5s;
+}
+.services .icon {
+    height: 100px;
+    width: 100px;
+    font-size: 2rem;
+    border-radius: 50%;
+    line-height: 1.55;
+    margin: 0 auto;
+    text-align: center;
+    box-shadow: 0 0 0 10px #0078ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 500m;
+}
+.services .icon i {
+    font-size: 40px;
+    color:#1e1e1e;
+}
+.services h3 {
+    font-size: 1.4rem;
+    text-transform: uppercase;
+    text-align: center;
+    padding: 0.4rem 0;
+    margin-top: 20px;
+}
+.services p {
+    color: #4e4e4e;
+}
+
+
+/* !-------counter */
+
+.counter {
+    padding: 8rem 0;
+    background-image: linear-gradient(rgba(0, 119, 255, 0.8), rgba(0, 119, 255, 0.8)), url(../images/counters-bg.jpg);
+    background-position: center center;
+    background-attachment: fixed;
+    background-size: cover;
+    position: relative;
+}
+.counter .counter-info .icon {
+    height: 60px;
+    width: 60px;
+    box-shadow: 0 0 0 10px #cde1f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.fs-2rem {
+    font-size: 2rem;
+}
+
+
+
+/* !---------work */
+
+.work {
+    padding: 50px 0;
+}
+.work .work-info img{
+    transition  : transform 1s ease-in-out;
+
+}
+.work .work-info:hover img {
+    transform:scale(1.35);
+}
+.work .work-info .text p {
+    font-size: 0.8rem;
+    color: #4e4e4e;
+
+}
+.work .work-info .text p span {
+    color:#0078ff;
+}
+.work .work-info  .icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 3px solid #0078ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.work .work-info  .icon i {
+    font-size: 1.4rem;
+    color: #0078ff;
+    float: right;
+}
+
+
+/* !----------> testimonials */
+.testimonials {
+    padding: 8rem 0;
+    background-image: linear-gradient(rgba(0, 119, 255, 0.7), rgba(0, 119, 255, 0.7)), url(../images/overlay-bg.jpg);
+    background-position: center center;
+    background-attachment: fixed;
+    background-size: cover;
+    position: relative;
+}
+.testimonials .image {
+    width: 140px;
+    height: 140px;
+}
+.testimonials h2 {
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin: 1.2rem 0;
+    font-size: 1.4rem;
+}
+.testimonials p {
+    font-size: 1.25rem;
+    font-weight: 300;
+}
+.carousel-indicators [data-bs-target] {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+}
+.carousel-indicators {
+    bottom: -60px;
+}
+
+
+
+/* !-----------blog */
+
+.blog {
+    padding: 50px 0;
+} 
+.blog .blog-card {
+    border:1px solid rgba(0, 0, 0, 0.175);
+}
+.blog .blog-card .text {
+    position: relative;
+}
+.blog .blog-card .text .title {
+    position: absolute;
+    text-align: center;
+    top: 0;
+    left: 50%;
+    transform: translate(-50% , -50%);
+    padding:8px 12px;
+    overflow: hidden;
+    background-color: #0078ff;
+    border-radius: 4px;
+}
+.blog .blog-card .text .title h5 {
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    letter-spacing: 0.1px;
+    margin-bottom: 0;
+}
+
+.blog .blog-card .text h3 {
+    font-size: 1.3rem;
+    margin-top: 0.6rem;
+}
+.blog .blog-card .text h3 a {
+    color: #1e1e1e;
+    transition: all 0.5s ease-in-out;
+}
+.blog .blog-card .text h3:hover a {
+    color: #0078ff;
+    transition: all 0.5s ease-in-out;
+}
+.blog .blog-card footer {
+    height: 50px;
+    background-color: #f8f8f8;
+    padding: 8px 10px;
+    border-top: 1px solid rgba(0, 0, 0, 0.175);
+}
+.blog .blog-card footer a {
+    display: inline-block;
+    text-decoration: none;
+    color: #1e1e1e;
+    transition: all 0.5s ease-in-out;
+}
+.blog .blog-card footer a:hover {
+    color: #0078ff;
+    text-decoration: none;
+    transition: all 0.5s ease-in-out;
+}
+.blog .blog-card footer .time,
+.blog .blog-card footer i {
+    color: #4e4e4e;
+}
+.blog .blog-card footer .image-footer {
+    width: 32px;
+    height: 32px;
+    margin-right: 4px;
+    overflow: hidden;
+}
+.blog .blog-card footer img {
+    vertical-align: middle;
+}
+
+
+
+/* !-----------contact */
+
+.contact {
+    padding: 8rem 0;
+    background-image: linear-gradient(rgba(0, 119, 255, 0.7), rgba(0, 119, 255, 0.7)), url(../images/overlay-bg.jpg);
+    background-position: center center;
+    background-attachment: fixed;
+    background-size: cover;
+    position: relative;
+}
+
+.contact .title-contact h3::before {
+    content: "";
+    position: absolute;
+    height: 3px;
+    background-color: #0078ff;
+    width: 100px;
+    bottom: -12px;
+}
+.contact form .inputs{
+    display: block;
+    width: 100%;
+    padding: .375rem .75rem;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #212529;
+    background-color: #fff;
+    border: 1px solid #dee2e6;;
+    border-radius: 0.375rem;;
+    transition: border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+}
+.contact form .inputs:focus{
+    color: #212529;
+    background-color: #fff;
+    border-color: #0078ff;
+    outline: 0;
+    box-shadow: 0 0 0 .25rem rgba(13, 110, 253, .25);
+}
+.contact form button[type=submit] {
+    background: #0078ff;
+    border: 0;
+    padding: 10px 24px;
+    color: #fff;
+    transition: 0.4s;
+    font-size: 1.2rem;
+    display:block;
+    margin-inline: auto;
+}
+.contact form  button[type=submit]:hover {
+    background: #3393ff;
+    box-shadow: 0 0 0 4px #cde1f8;
+}
+.contact .contact-right p {
+    font-size: 1.25rem;
+    font-weight: 300;
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+.contact .info {
+    margin-bottom: 10px;
+}
+.contact .info i {
+    color: #0077ff84;
+    margin-right: 10px;
+}
+
+.contact .social .icon {
+    height: 40px;
+    width: 40px;
+    font-size: 1.2rem;
+    border-radius: 50%;
+    line-height: 1.6;
+    margin: 0 15px 0 0;
+    box-shadow: 0 0 0 3px #0078ff;
+    transition: all 500ms ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contact .social .icon:hover{
+    background-color: #0078ff;
+    color: #fff;
+    box-shadow: 0 0 0 3px #cde1f8;
+    transition: all 500ms ease;
+}
+.contact .social .icon:hover i {
+    color: #fff;
+    transition: all 500ms ease;
+}
+.contact .social .icon a {
+    color: #1e1e1e;
+    text-decoration: none;
+    transition: all 0.5s ease-in-out;
+}
+.contact .social .icon a i {
+    color: #1e1e1e;
+}
+
+
+/* !---------footer */
+
+.footer {
+    text-align: center;
+    color: #fff;
+    padding: 25px 0;
+    background: #0062d3;
+}
+
+
+/* !--------arrow-up */
+
+.arrow-up {
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+    z-index: 2004;
+}
+.arrow-up a {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #0078ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    transition: all 0.5s ease-in-out;
+}
+.arrow-up a:hover {
+    background-color: #3393ff;
+}
+.arrow-up a i {
+    color: #fff;
+}
